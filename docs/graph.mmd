@@ -1,0 +1,36 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	memory_load(memory_load)
+	plan(plan)
+	retrieve(retrieve)
+	draft(draft)
+	check(check)
+	judge(judge)
+	reflect(reflect)
+	finish(finish)
+	memory_save(memory_save)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> memory_load;
+	check -.-> finish;
+	check -.-> judge;
+	check -.-> reflect;
+	draft --> check;
+	finish --> memory_save;
+	judge -.-> finish;
+	judge -.-> reflect;
+	memory_load --> plan;
+	plan -.-> finish;
+	plan -.-> retrieve;
+	reflect -.-> draft;
+	reflect -.-> retrieve;
+	retrieve --> draft;
+	memory_save --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+
