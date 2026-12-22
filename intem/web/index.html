@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Intem</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css?v=3">
+  <script src="/assets/app.js?v=3" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <strong class="wordmark"><span class="brand-mark" aria-hidden="true">i</span>Intem</strong>
+    <button id="new-chat" class="new-chat" type="button"><span aria-hidden="true">+</span> Новый чат</button>
+  </header>
+  <main class="chat">
+    <div class="scroll" id="scroll">
+      <div class="thread">
+        <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+          <h1 id="welcome-title">Спросите о правилах МИФИ</h1>
+          <p>Перевод, восстановление, стипендии и другие учебные вопросы.</p>
+        </section>
+        <div id="messages" role="log" aria-label="Переписка"></div>
+        <div id="status" role="status" hidden>
+          <span class="waiting-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span id="status-text"></span>
+        </div>
+      </div>
+    </div>
+    <div class="composer-area">
+      <form class="composer" id="composer" novalidate>
+        <textarea id="question" aria-label="Сообщение Intem" placeholder="Напишите вопрос…" rows="1" minlength="3" maxlength="6000" required></textarea>
+        <button id="send" class="send" type="submit" aria-label="Отправить" title="Отправить">↑</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
