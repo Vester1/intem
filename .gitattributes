@@ -1,0 +1,3 @@
+# The corpus manifest verifies the downloaded files byte for byte.
+/data/mephi/*.html -text -diff
+/data/mephi/*.pdf -text -diff
